@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(120deg, #3b8d99, #1f2f3a);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 50px;
+  color: #f4f8f8;
+}
+
+/* Input Box */
+.weather-input-box {
+  background: rgba(255, 255, 255, 0.12);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+  padding: 25px 35px;
+  width: 55%;
+  text-align: center;
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+}
+
+.weather-input-box h1 {
+  margin-bottom: 18px;
+  font-size: 1.7rem;
+  font-weight: 600;
+}
+
+.weather-input-box input {
+  width: 75%;
+  padding: 13px;
+  border-radius: 35px;
+  border: 1px solid #dedede;
+  font-size: 1rem;
+  text-align: center;
+  outline: none;
+  color: #1f2f3a;
+}
+
+.weather-input-box input::placeholder {
+  color: #8ca6a8;
+}
+
+.weather-input-box button {
+  margin-top: 18px;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 35px;
+  background-color: #23675a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.weather-input-box button:hover {
+  background-color: #3b8d99;
+  transform: scale(1.07);
+}
+
+/* Cards Container */
+.weather-container {
+  margin-top: 35px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 20px;
+  width: 92%;
+  overflow-x: auto;
+}
+
+.weather-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Weather Cards */
+.weather-card {
+  flex: 1 0 230px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  padding: 18px;
+  color: #fff;
+  box-shadow: 0 7px 20px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+.weather-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.weather-card h1,
+.weather-card h2 {
+  margin: 6px 0;
+  text-align: center;
+}
+
+.weather-card h1 {
+  color: #00eaff;
+}
+
+.weather-card img {
+  width: 75px;
+  margin-top: 12px;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.7));
+}
